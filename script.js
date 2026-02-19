@@ -4,7 +4,7 @@ import * as THREE from "three";
 const CONFIG = {
     laneWidth: 2.5,
     cameraOffset: { x: 0, y: 7, z: 10 },
-    gravity: 0.015,
+    gravity: 0.025,
     jumpPower: 0.35,
     baseSpeed: 0.2,
     speedInc: 0.0001,
